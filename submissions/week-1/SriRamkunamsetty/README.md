@@ -4,7 +4,7 @@
 
 <!-- Export angry and surprised faces side by side (512×512 each) to day-05/day05.png. -->
 
-- **Figma Link:** _Add your Figma URL (sharing: Anyone with the link can view)._
+- **Figma Link:** https://www.figma.com/design/xprhK0zOCsRWjepmpfApRw?node-id=2-69
 - **Eye gap:** _Add your locked eye spacing, e.g. 96px centre to centre._
 - **Mouth position:** _Add where it sits on the face._
 - **Angry:** _Add what changed to make it angry._
